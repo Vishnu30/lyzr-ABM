@@ -1,0 +1,407 @@
+[
+  {
+    "id": "banking-cx-agent",
+    "name": "AI Customer Service Agent for Banking",
+    "primary_industry": "Banking",
+    "primary_function": "Customer Support",
+    "industries": [
+      "Banking"
+    ],
+    "functions": [
+      "Customer Support",
+      "Operations"
+    ],
+    "pains": [
+      "High handle time / slow responses",
+      "Inconsistent customer experience",
+      "Too much manual data stitching"
+    ],
+    "summary": "Multi-channel AI support mesh that resolves routine queries, fetches account data, and drafts compliant responses.",
+    "systems": [
+      "Core banking systems",
+      "CRM",
+      "Ticketing platform",
+      "Email & chat channels"
+    ],
+    "example_clients": [
+      "Mid-size Bank",
+      "Japanese Bank (Onboarding)"
+    ],
+    "problems": [
+      "Agents spend too much time navigating core systems before replying to customers.",
+      "Response quality varies across regions and teams.",
+      "Supervisors have no single place to see what AI is doing vs humans."
+    ],
+    "example_flows": [
+      "Customer raises a balance or statement query via chat, agent fetches data from CBS + CRM and responds in one step.",
+      "AI reads tickets, clusters intents, and routes high-risk cases to humans with full context.",
+      "Post-call wrap up notes and CRM updates are automated from call transcripts."
+    ],
+    "kpis": [
+      "Up to 60\u201380% faster response time on L1 queries.",
+      "Improved first contact resolution for standard requests.",
+      "Higher CSAT and NPS with more consistent responses."
+    ],
+    "why_lyzr": "Lyzr deploys the support agent mesh inside the bank\u2019s environment with guardrails, audit trails, and human-in-the-loop for sensitive flows.",
+    "base_hours_saved_per_month": 120,
+    "start_scope": "Start with 2\u20133 top FAQ categories and post-login support, then expand to full-service."
+  },
+  {
+    "id": "invoice-automation-agent",
+    "name": "Vendor Invoice Automation Mesh",
+    "primary_industry": "Manufacturing",
+    "primary_function": "Operations",
+    "industries": [
+      "Manufacturing",
+      "Services",
+      "Retail / Consumer"
+    ],
+    "functions": [
+      "Operations",
+      "Finance"
+    ],
+    "pains": [
+      "Repetitive back-office tasks",
+      "Too much manual data stitching"
+    ],
+    "summary": "Agentic back-office flow that validates invoices, checks POs, and pushes updates into ERPs and finance tools.",
+    "systems": [
+      "ERP (SAP / Oracle)",
+      "QuickBooks or finance system",
+      "Vendor portals"
+    ],
+    "example_clients": [
+      "Customer service leader (NPD powered)"
+    ],
+    "problems": [
+      "AP teams manually reconcile every invoice with purchase orders and GRNs.",
+      "Turnaround times for vendor payouts are unpredictable.",
+      "Finance leadership lacks real-time visibility into blocked invoices."
+    ],
+    "example_flows": [
+      "Invoice PDF is ingested, agent extracts fields, validates against PO, and flags mismatches with reasoning.",
+      "Agent nudges business owners on Slack or email for approvals with pre-filled summaries.",
+      "Exceptions are summarized and routed to an analyst with suggested resolution paths."
+    ],
+    "kpis": [
+      "Reduction in manual invoice handling time per document.",
+      "Faster cycle time from invoice receipt to payment.",
+      "Lower error rates and fewer vendor escalations."
+    ],
+    "why_lyzr": "Lyzr lets you orchestrate document understanding, business rules, and approvals in one place without rebuilding your ERP.",
+    "base_hours_saved_per_month": 80,
+    "start_scope": "Automate 1\u20132 high-volume vendor categories before rolling out to the full base."
+  },
+  {
+    "id": "hr-hiring-assistant",
+    "name": "AI Hiring & JD Assistant",
+    "primary_industry": "HR Tech",
+    "primary_function": "HR / People",
+    "industries": [
+      "HR Tech",
+      "SaaS"
+    ],
+    "functions": [
+      "HR / People"
+    ],
+    "pains": [
+      "Slow hiring / interview cycles",
+      "Too many systems, not enough automation"
+    ],
+    "summary": "Agent that converts rough role needs into JDs, screens applicants, and keeps hiring pipelines moving.",
+    "systems": [
+      "ATS",
+      "Calendaring",
+      "Email",
+      "HRIS"
+    ],
+    "example_clients": [
+      "Leading HR tech innovator"
+    ],
+    "problems": [
+      "Recruiters rewrite similar JDs and emails for every new role.",
+      "Shortlisted candidates get delayed responses and drop out.",
+      "Hiring managers don\u2019t have a single consolidated view of candidate signals."
+    ],
+    "example_flows": [
+      "Hiring manager fills a quick role-intake form, agent generates JD variants for different channels.",
+      "Agent reviews resumes, tags top candidates, and drafts outreach emails.",
+      "Interview feedback from various tools is summarized into one hiring recommendation note."
+    ],
+    "kpis": [
+      "Reduced time-to-first-touch for promising candidates.",
+      "Fewer manual steps per role creation.",
+      "Improved hiring manager satisfaction with pipeline quality."
+    ],
+    "why_lyzr": "With Lyzr, HR teams get an always-on hiring co-pilot that still runs entirely within their secure HR stack.",
+    "base_hours_saved_per_month": 60,
+    "start_scope": "Start with 1\u20132 high-volume roles or business units before expanding."
+  },
+  {
+    "id": "interview-agent",
+    "name": "Adaptive Interview Agent",
+    "primary_industry": "HR / Talent",
+    "primary_function": "HR / People",
+    "industries": [
+      "HR Tech",
+      "Consulting"
+    ],
+    "functions": [
+      "HR / People"
+    ],
+    "pains": [
+      "Slow hiring / interview cycles"
+    ],
+    "summary": "Interview companion that runs structured interviews, scores responses, and standardizes evaluations.",
+    "systems": [
+      "Video platform",
+      "Coding assessment tools",
+      "ATS"
+    ],
+    "example_clients": [
+      "Curatal"
+    ],
+    "problems": [
+      "Interviewers ask inconsistent questions across candidates.",
+      "Notes are scattered across tools and hard to compare.",
+      "Recruiters spend hours synthesizing feedback before decision meetings."
+    ],
+    "example_flows": [
+      "Agent suggests tailored interview questions based on JD and resume.",
+      "During or after the call, responses are summarized into strengths, risks, and follow-ups.",
+      "Final candidate summaries are generated for hiring committees."
+    ],
+    "kpis": [
+      "More consistent interviews across interviewers.",
+      "Lower time spent on interview debriefs.",
+      "Better documentation for hiring decisions."
+    ],
+    "why_lyzr": "Lyzr combines evaluation logic, scoring, and governance so interview data stays private and auditable.",
+    "base_hours_saved_per_month": 70,
+    "start_scope": "Pilot on one role family (for example engineers or sales) before expanding."
+  },
+  {
+    "id": "incident-risk-agent",
+    "name": "Incident Risk & Recommendation Agent",
+    "primary_industry": "IT Services",
+    "primary_function": "IT / Engineering",
+    "industries": [
+      "IT Services",
+      "Consulting",
+      "Manufacturing"
+    ],
+    "functions": [
+      "IT / Engineering",
+      "Operations"
+    ],
+    "pains": [
+      "Incident / risk investigations are slow",
+      "Too much manual data stitching"
+    ],
+    "summary": "Agent that reads logs, tickets, and prior incidents to help teams prevent and resolve issues faster.",
+    "systems": [
+      "Ticketing / ITSM",
+      "Logging platform",
+      "Vector DB"
+    ],
+    "example_clients": [
+      "NTT Data"
+    ],
+    "problems": [
+      "Engineers jump between logging tools, ITSM, and docs to understand an incident.",
+      "Root-cause analysis writes ups happen late or not at all.",
+      "Leaders do not have a clear view of recurring failure patterns."
+    ],
+    "example_flows": [
+      "New incident is created, agent pulls similar past incidents and suggests likely components involved.",
+      "Agent drafts a first version of RCA from tickets, commits, and chats.",
+      "Patterns across incidents are summarized into recommendations for platform hardening."
+    ],
+    "kpis": [
+      "Reduced mean-time-to-resolution for recurring issues.",
+      "More consistent RCAs captured for major incidents.",
+      "Fewer repeat incidents in the same service area."
+    ],
+    "why_lyzr": "Lyzr can be embedded directly into existing incident tools while keeping production logs and traces inside your cloud.",
+    "base_hours_saved_per_month": 90,
+    "start_scope": "Start with one key product or platform and a subset of critical incident types."
+  },
+  {
+    "id": "ai-sdr-jazon",
+    "name": "Jazon \u2013 AI SDR",
+    "primary_industry": "SaaS",
+    "primary_function": "Sales / GTM",
+    "industries": [
+      "SaaS",
+      "Consulting"
+    ],
+    "functions": [
+      "Sales / GTM",
+      "Marketing"
+    ],
+    "pains": [
+      "Low SDR productivity",
+      "Repetitive back-office tasks"
+    ],
+    "summary": "Outbound SDR co-pilot that researches accounts, drafts outreach, and manages follow-ups.",
+    "systems": [
+      "CRM (HubSpot / Salesforce)",
+      "Email platform",
+      "Sales engagement tools"
+    ],
+    "example_clients": [
+      "GoML"
+    ],
+    "problems": [
+      "Reps spend more time researching than actually reaching out.",
+      "Sequences are generic and do not reflect account context.",
+      "Leads fall through the cracks after a couple of touches."
+    ],
+    "example_flows": [
+      "Agent builds an account brief from public data and CRM notes.",
+      "Personalized first-touch and follow-up emails are generated and queued in sequences.",
+      "Meeting summaries are pushed back to CRM with next-best-actions."
+    ],
+    "kpis": [
+      "More high quality touches per rep per day.",
+      "Higher reply and meeting-booked rates.",
+      "Cleaner CRM hygiene for outbound opportunities."
+    ],
+    "why_lyzr": "Sales teams keep full control over messaging while Lyzr orchestrates agents that do the heavy lifting behind the scenes.",
+    "base_hours_saved_per_month": 100,
+    "start_scope": "Start with one ICP segment and a single outbound playbook."
+  },
+  {
+    "id": "ai-marketer-skott",
+    "name": "Skott \u2013 AI Marketer & Campaign Orchestrator",
+    "primary_industry": "SaaS",
+    "primary_function": "Marketing",
+    "industries": [
+      "SaaS",
+      "HR Tech",
+      "Banking"
+    ],
+    "functions": [
+      "Marketing"
+    ],
+    "pains": [
+      "Too many systems, not enough automation",
+      "Repetitive back-office tasks"
+    ],
+    "summary": "Marketing co-pilot that plans, creates, and repurposes content across channels.",
+    "systems": [
+      "CMS",
+      "Marketing automation",
+      "SEO tools"
+    ],
+    "example_clients": [
+      "GoML",
+      "Enterprise AI platform marketing team"
+    ],
+    "problems": [
+      "Teams juggle multiple tools to keep content calendars updated.",
+      "Campaign assets are created from scratch instead of repurposed.",
+      "Leaders struggle to see how content maps to pipeline."
+    ],
+    "example_flows": [
+      "Agent turns a webinar or long-form article into emails, posts, and ad copy.",
+      "It suggests campaign calendars by segment and intent.",
+      "Performance is summarized into simple views for GTM leaders."
+    ],
+    "kpis": [
+      "Higher content output without expanding headcount.",
+      "More consistent multi-channel presence.",
+      "Better visibility into campaign performance and next steps."
+    ],
+    "why_lyzr": "Lyzr lets marketing teams plug into existing tools while keeping brand and compliance rules enforced at the agent level.",
+    "base_hours_saved_per_month": 60,
+    "start_scope": "Start with one core content pillar and your primary channel."
+  },
+  {
+    "id": "cx-airlines-agent",
+    "name": "CX Automation Agent for Airlines",
+    "primary_industry": "Airlines",
+    "primary_function": "Customer Support",
+    "industries": [
+      "Airlines"
+    ],
+    "functions": [
+      "Customer Support",
+      "Operations"
+    ],
+    "pains": [
+      "High handle time / slow responses",
+      "Inconsistent customer experience"
+    ],
+    "summary": "Support agent mesh that handles post-booking requests, disruptions, and policy questions across markets.",
+    "systems": [
+      "Booking system",
+      "CRM",
+      "Support platform"
+    ],
+    "example_clients": [
+      "Airasia"
+    ],
+    "problems": [
+      "Agents deal with high volumes of repetitive itinerary and refund questions.",
+      "Rules differ by route, fare family, and partner airline.",
+      "Travel disruptions create sudden spikes in contact volume."
+    ],
+    "example_flows": [
+      "Agent handles standard date-change or cancellation flows without human intervention.",
+      "It composes policy-compliant responses for vouchers, refunds, and waivers.",
+      "Disruption scenarios are summarized for human agents with suggested actions."
+    ],
+    "kpis": [
+      "Sharp reduction in average handle time for post-booking queries.",
+      "Higher self-service containment rate.",
+      "More consistent policy application across markets."
+    ],
+    "why_lyzr": "Lyzr can encode airline-specific rules while keeping all passenger and booking data inside the airline\u2019s environment.",
+    "base_hours_saved_per_month": 110,
+    "start_scope": "Start with post-booking flows before expanding to pre-booking and loyalty."
+  },
+  {
+    "id": "hr-coach-agent",
+    "name": "AI Coach & Meeting Assistant",
+    "primary_industry": "HR / People",
+    "primary_function": "HR / People",
+    "industries": [
+      "HR Tech",
+      "Enterprise"
+    ],
+    "functions": [
+      "HR / People"
+    ],
+    "pains": [
+      "Too many systems, not enough automation"
+    ],
+    "summary": "Coaching and relationship-intelligence agent that helps leaders prepare for and follow through on key conversations.",
+    "systems": [
+      "HRIS",
+      "Calendar",
+      "Communication tools"
+    ],
+    "example_clients": [
+      "SurePeople"
+    ],
+    "problems": [
+      "Managers struggle to personalize coaching for each team member.",
+      "Insights from surveys and assessments are underused.",
+      "Follow-ups after important meetings are inconsistent."
+    ],
+    "example_flows": [
+      "Agent prepares a one-page brief before 1:1s based on history and assessments.",
+      "After meetings, it drafts recap notes and suggested follow-up actions.",
+      "It aggregates coaching activity into simple people-leadership dashboards."
+    ],
+    "kpis": [
+      "More structured 1:1s and development conversations.",
+      "Higher engagement with feedback and assessments.",
+      "Better visibility for HR on coaching behaviors."
+    ],
+    "why_lyzr": "Lyzr lets organizations combine sensitive people data and AI coaching safely with strong governance.",
+    "base_hours_saved_per_month": 50,
+    "start_scope": "Pilot with one leadership cohort or function."
+  }
+]

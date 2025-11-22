@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Lyzr AI Agent Opportunity Map</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Personalized AI Agent Opportunity Map powered by Lyzr." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div>
+        <h1 id="page-title">AI Agent Opportunity Map</h1>
+        <p id="page-subtitle" class="subtitle">
+          See where AI agents can unlock the most impact for your team.
+        </p>
+      </div>
+      <div class="badge">
+        <span class="badge-label">Powered by</span>
+        <span class="badge-brand">Lyzr Agent Studio</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel panel-form">
+        <h2>1. Context</h2>
+        <p class="hint">Pre-filled from your ABM link, but you can tweak anything here.</p>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" type="text" placeholder="Acme Bank" />
+          </div>
+          <div class="field">
+            <label for="industry">Industry</label>
+            <select id="industry">
+              <option value="">Select industry</option>
+              <option>Banking</option>
+              <option>Insurance</option>
+              <option>HR Tech</option>
+              <option>SaaS</option>
+              <option>IT Services</option>
+              <option>Consulting</option>
+              <option>Manufacturing</option>
+              <option>Airlines</option>
+              <option>Retail / Consumer</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="function">Primary team / function</label>
+            <select id="function">
+              <option value="">Select function</option>
+              <option>Customer Support</option>
+              <option>Sales / GTM</option>
+              <option>Marketing</option>
+              <option>HR / People</option>
+              <option>Operations</option>
+              <option>Finance</option>
+              <option>IT / Engineering</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="team-size">Team size (approx)</label>
+            <input id="team-size" type="number" min="1" step="1" value="10" />
+          </div>
+          <div class="field">
+            <label for="monthly-volume">Monthly workload (tickets / leads / tasks)</label>
+            <input id="monthly-volume" type="number" min="0" step="100" value="5000" />
+          </div>
+          <div class="field">
+            <label for="avg-salary">Avg fully-loaded cost / FTE (per year)</label>
+            <input id="avg-salary" type="number" min="0" step="5000" value="2500000" />
+          </div>
+        </div>
+
+        <h2 class="section-heading">2. Current challenges</h2>
+        <p class="hint">Pick what feels closest to your current reality.</p>
+
+        <div id="pains" class="pills">
+          <button type="button" class="pill" data-pain="High handle time / slow responses">
+            High handle time / slow responses
+          </button>
+          <button type="button" class="pill" data-pain="Too much manual data stitching">
+            Too much manual data stitching
+          </button>
+          <button type="button" class="pill" data-pain="Low SDR productivity">
+            Low SDR productivity
+          </button>
+          <button type="button" class="pill" data-pain="Repetitive back-office tasks">
+            Repetitive back-office tasks
+          </button>
+          <button type="button" class="pill" data-pain="Inconsistent customer experience">
+            Inconsistent customer experience
+          </button>
+          <button type="button" class="pill" data-pain="Slow hiring / interview cycles">
+            Slow hiring / interview cycles
+          </button>
+          <button type="button" class="pill" data-pain="Incident / risk investigations are slow">
+            Incident / risk investigations are slow
+          </button>
+          <button type="button" class="pill" data-pain="Too many systems, not enough automation">
+            Too many systems, not enough automation
+          </button>
+        </div>
+
+        <button id="generate" class="primary-btn">Generate opportunity map</button>
+
+        <p class="microcopy">
+          Tip for sales: share a link like
+          <code>?company=Acme%20Bank&industry=Banking&function=Customer%20Support</code>
+          in your outreach.
+        </p>
+      </section>
+
+      <section class="panel panel-results">
+        <h2>3. Recommended agent blueprints</h2>
+        <p class="hint">Based on similar deployments with current Lyzr customers.</p>
+
+        <div id="impact-summary" class="impact-summary hidden">
+          <div>
+            <div class="impact-label">Estimated hours saved / month</div>
+            <div id="impact-hours" class="impact-value">–</div>
+          </div>
+          <div>
+            <div class="impact-label">Estimated cost savings / year</div>
+            <div id="impact-cost" class="impact-value">–</div>
+          </div>
+          <div>
+            <div class="impact-label">Suggested starting scope</div>
+            <div id="impact-scope" class="impact-tag">–</div>
+          </div>
+        </div>
+
+        <div id="results" class="results-list empty-state">
+          <p>Fill the context on the left and click <strong>Generate opportunity map</strong> to see recommended agents.</p>
+        </div>
+
+        <div id="cta" class="cta hidden">
+          <h3>4. Turn this map into a pilot</h3>
+          <p>
+            Want a detailed blueprint for your stack? Share this map with Lyzr and we’ll co-design a
+            pilot inside your own cloud.
+          </p>
+          <div class="cta-actions">
+            <a id="cta-email" class="secondary-btn" href="#">
+              Email this map to Lyzr
+            </a>
+            <button id="cta-print" class="ghost-btn" type="button">
+              Download as PDF
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Built as an ABM asset • Static HTML · No sign-up required</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
